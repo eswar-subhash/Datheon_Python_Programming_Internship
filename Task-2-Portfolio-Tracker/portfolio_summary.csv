@@ -1,0 +1,4 @@
+Ticker,Company,Shares,Buy Price,Current Price,Invested,Market Value,Gain/Loss ($),Gain/Loss (%),Price Source
+AAPL,Apple Inc.,10.0,150.0,235.4,1500.0,2354.0,854.0,56.93,prices.csv
+MSFT,Microsoft,5.0,400.0,478.1,2000.0,2390.5,390.5,19.53,prices.csv
+TOTAL,,,,,3500.0,4744.5,1244.5,35.56,
